@@ -2,6 +2,11 @@
 
 A Claude Code plugin marketplace for App Store Optimisation (ASO) tooling.
 
+Sample output
+
+<img width="613" height="771" alt="Screenshot 2026-05-02 at 15 31 30" src="https://github.com/user-attachments/assets/9b870be1-5115-4c18-ad9c-7e2971ad04b9" />
+
+
 ## Install
 
 ```bash
